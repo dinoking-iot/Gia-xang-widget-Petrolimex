@@ -24,3 +24,6 @@ Bạn có bao giờ muốn biết giá xăng mới nhất mà không cần mở 
 
 ---
 *💡 Dữ liệu được cập nhật liên tục từ nguồn công khai — chính xác, nhanh chóng và hoàn toàn miễn phí.*
+
+![Mô tả ảnh](giaxang1.png)
+![Mô tả ảnh](giaxang2.png)
