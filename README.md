@@ -3,6 +3,7 @@
   <p>
     <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
     <img src="https://img.shields.io/badge/Core-Rust-DEA584?style=for-the-badge&logo=rust&logoColor=white" alt="Core" />
+    <img src="https://img.shields.io/github/v/release/dinoking-iot/gia-xang-widget-petrolimex?style=for-the-badge&label=Version&color=blue&display_name=release" alt="Version" />
     <img src="https://img.shields.io/badge/Data-Petrolimex_%26_PVOIL-FF6600?style=for-the-badge" alt="Data Source" />
     <img src="https://img.shields.io/badge/Type-Home_Screen_Widget-blue?style=for-the-badge" alt="Widget" />
     <img src="https://img.shields.io/badge/Battery-Ultra_Light-brightgreen?style=for-the-badge" alt="Battery" />
@@ -49,6 +50,8 @@
 2. **Open Widget Picker / Mở kho tiện ích:** Press and hold an empty space on your Android home screen, then select **Widgets**. *(Nhấn giữ vào vùng trống trên màn hình chính điện thoại Android và chọn mục Widget / Tiện ích.)*
 3. **Add Widget / Thêm tiện ích:** Find and drag **"Giá Xăng Petrolimex"** onto your home screen. *(Tìm và kéo tiện ích "Giá Xăng Petrolimex" ra màn hình chính.)*
 4. **Customize / Tùy chỉnh:** Select your price zone (Zone 1 or Zone 2), set transparency and theme, and enjoy! *(Chọn vùng giá, tinh chỉnh giao diện theo gu của bạn và hoàn tất!)*
+
+---
 
 <div align="center">
   <a href="https://github.com/dinoking-iot/Gia-xang-widget-Petrolimex/releases/latest">
